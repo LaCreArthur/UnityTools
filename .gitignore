@@ -1,2 +1,4 @@
 # ignore asmdef file because GUID references are not stable 
 Scripts/AS.Toolbox.asmdef*
+# Unity-generated project files
+*.csproj
